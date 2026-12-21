@@ -4,6 +4,7 @@ The first public version is 0.9.14. The earlier versions are listed to show how 
 
 | Version | What is new |
 | --- | --- |
+| 0.9.15 | A number of copy threads of your own is also used for one large file between two SSDs, which always used 8 before |
 | 0.9.14 | The installer is half as large, and Threadway starts a little faster. The search bar goes away when a search is closed, and the filter box works again after it. A tab for a server that is open at start can ask for the password also when the server answers at once |
 | 0.9.13 | Threadway looks for new versions and updates itself when you choose to |
 | 0.9.12 | Internal changes only. Nothing new to see |
