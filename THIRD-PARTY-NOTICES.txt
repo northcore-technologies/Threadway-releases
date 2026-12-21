@@ -1,0 +1,31 @@
+Threadway includes the following software from others. The full license texts that come with the packages
+are in the folder "licenses" next to the program.
+
+  .NET                                    Copyright (c) .NET Foundation and Contributors          MIT
+  Bouncy Castle Cryptography              Copyright (c) 2000-2026 The Legion of the Bouncy Castle MIT
+  CommunityToolkit.Mvvm                   Copyright (c) .NET Foundation and Contributors          MIT
+  Microsoft.Extensions.*.Abstractions     Copyright (c) Microsoft Corporation                     MIT
+  SharpCompress                           Copyright (c) 2025 Adam Hathcock                        MIT
+  SSH.NET                                 Copyright (c) Renci 2010-2026                           MIT
+  Velopack                                Copyright (c) Velopack Ltd.                             MIT
+  xterm.js                                Copyright (c) 2017-2019, The xterm.js authors           MIT
+  Microsoft Edge WebView2                 Copyright (c) Microsoft Corporation                     BSD-3-Clause
+  Windows App SDK                         Copyright (c) Microsoft Corporation                     Microsoft Software License Terms
+
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
